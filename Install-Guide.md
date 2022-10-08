@@ -1,6 +1,12 @@
 ## Installing the webUI/Backend
 
-The installation is largely the same as the original AUTOMATIC1111's fork. If there are any issues, you might want to look at [their wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) first before [submitting an issue](https://github.com/Interpause/auto-sd-krita/issues).
+Follow the corresponding installation guide from AUTOMATIC1111's wiki:
+
+- [Nvidia GPU](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-NVidia-GPUs)
+- [AMD GPU](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Install-and-Run-on-AMD-GPUs)
+- [Apple](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Installation-on-Apple-Silicon)
+
+The installation process is almost exactly the same because instead of modifying the codebase, the backend server calls the webUI's internal APIs. If there are any issues, you might want to look at [AUTOMATIC1111's wiki](https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki) first before [submitting an issue](https://github.com/Interpause/auto-sd-krita/issues).
 
 **However**, I appended `.template` to `webui-user.bat` and `webui.sh`. So first, _copy_ `webui-user.bat.template` and _rename_ it to `webui-user.bat`. Afterwards, fill in the values. For example:
 
@@ -21,7 +27,7 @@ call webui.bat
 
 Afterwards, double click `webui-user.bat` as per normal to run it & begin the (_extremely_ long; be patient) installation.
 
-
+## Plugin Installation
 
 
 
