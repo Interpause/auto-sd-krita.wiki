@@ -1,10 +1,10 @@
 ## Overview
 
-Just drop a pull request. Thanks.
+Refer to <https://github.com/Interpause/auto-sd-krita/wiki/TODO>. Pull requests are nice, thanks.
 
 ## Code Coverage
 
-Analyzing the diff, these are the main changes (& hence the main parts to maintain):
+As we are building on top of AUTOMATIC1111's fork, changes should not additive and not intrusive. The following are where the Krita plugin's code lie:
 
 - the `krita_plugin` folder, which contains the krita plugin's code.
   - has to be touched if adding new features/exposing current ones in the GUI.
