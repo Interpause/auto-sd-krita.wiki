@@ -1,5 +1,3 @@
-# TODO
-
 1. Regularly update to upstream & fix resultant bugs.
     - I will do this at least once a week; more often if there are no breaking changes.
 2. Figure out API for calling scripts.
