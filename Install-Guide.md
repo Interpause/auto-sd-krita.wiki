@@ -1,3 +1,5 @@
+This guide is primarily written for Windows users. However, development is done on a (Gentoo) Linux laptop, so Linux users should have a smooth setup.
+
 ## Installing the webUI/Backend
 
 Follow the corresponding installation guide from AUTOMATIC1111's wiki:
@@ -29,16 +31,42 @@ Afterwards, double click `webui-user.bat` as per normal to run it & begin the (_
 
 ## Plugin Installation
 
+[Download Krita](https://krita.org/en/download/krita-desktop/) and launch it.
 
+### Find the `pykrita` folder
 
-Then, follow from [Plugin Installation](#plugin-installation) onwards. Small tip, use symlinks if you want the plugin to auto-update:
+On the menubar, go to `Settings > Manage Resources...`.
 
-```sh
-# symlink on windows
-mklink /j C:\\...\pykrita\krita_diff C:\\...\auto-sd-krita\krita_plugin\krita_diff
-mklink C:\\...\pykrita\krita_diff.desktop C:\\...\auto-sd-krita\krita_plugin\krita_diff.desktop
+On the popup, click `Open Resource Folder`. Take note of the `pykrita` folder located inside (or create it if it doesn't exist).
 
-# symlink on linux
-ln -rs /.../auto-sd-krita/krita_plugin/krita_diff /.../pykrita/krita_diff
-ln -rs /.../auto-sd-krita/krita_plugin/krita_diff.desktop /.../pykrita/krita_diff.desktop
+### Install the plugin
+
+The following assumes you cloned/downloaded the repository to `C:\Users\john\Documents` and did not rename the folder from `auto-sd-krita`. Adjust accordingly.
+
+The plugin consists of the `krita_diff` folder and `krita_diff.desktop` file located in `C:\Users\john\Documents\auto-sd-krita\krita_plugin`. To install the plugin, copy them into the `pykrita` folder from earlier.
+
+#### (Alternative) Symlink install
+
+A symlink is a shortcut to a file or folder that redirects to the real file or folder when read by an application, allowing for **automatic updates** to the plugin. However, symlinks require admin permissions and are _fragile_ on Windows.
+
+Open an admin prompt and run the following commands, adjusting the file/folder paths based on your own configuration:
+
+```bat
+cd <location-of-pykrita-folder>
+mklink /j krita_diff C:\Users\john\Documents\auto-sd-krita\krita_plugin\krita_diff
+mklink krita_diff.desktop C:\Users\john\Documents\auto-sd-krita\krita_plugin\krita_diff.desktop
 ```
+
+### Enabling the plugin
+
+1. Restart Krita.
+2. On the menubar, go to `Settings > Configure Krita...`
+3. On the left sidebar, go to `Python Plugin Manager`.
+4. Look for `Stable Diffusion Plugin` and tick the checkbox.
+5. Restart Krita again for changes to take effect.
+
+The `SD Plugin` docked window should appear on the left of the Krita window. If it does not, look on the menubar under `Settings > Dockers` for `SD Plugin`.
+
+## Next Steps
+
+You might want to check out the [Usage Guide](https://github.com/Interpause/auto-sd-krita/wiki/Usage-Guide).
