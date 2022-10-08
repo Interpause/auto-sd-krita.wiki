@@ -67,6 +67,12 @@ mklink krita_diff.desktop C:\Users\john\Documents\auto-sd-krita\krita_plugin\kri
 
 The `SD Plugin` docked window should appear on the left of the Krita window. If it does not, look on the menubar under `Settings > Dockers` for `SD Plugin`.
 
+### Troubleshooting
+
+If the `SD Plugin` docked window doesn't appear and isn't present under `Settings > Dockers`, follow steps 1 to 4 from [Enabling the plugin](#enabling-the-plugin). `Stable Diffusion Plugin` will likely be greyed out. [Submit an issue](https://github.com/Interpause/auto-sd-krita/issues) with the error message that is shown when hovering over it.
+
+If `Stable Diffusion Plugin` is not present, ensure you followed [Install the plugin](#install-the-plugin) closely.
+
 ## Next Steps
 
 You might want to check out the [Usage Guide](https://github.com/Interpause/auto-sd-krita/wiki/Usage-Guide).
