@@ -14,4 +14,4 @@ As we are building on top of AUTOMATIC1111's fork, changes should not additive a
 
 ## Tips
 
-- Delete "~/.config/krita/krita_diff_plugin.ini" between tests to be sure plugin is running from a blank slate.
+- Delete `~/.config/krita/krita_diff_plugin.ini` between tests to be sure plugin is running from a blank slate.
