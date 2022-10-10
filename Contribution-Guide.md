@@ -11,3 +11,7 @@ As we are building on top of AUTOMATIC1111's fork, changes should not additive a
 - the `krita_server` folder, which imports and exposes internal API via a REST API.
 - `launch.py`, which has been modified to launch `krita_server`.
 - `requirements.txt`
+
+## Tips
+
+- Delete "~/.config/krita/krita_diff_plugin.ini" between tests to be sure plugin is running from a blank slate.
