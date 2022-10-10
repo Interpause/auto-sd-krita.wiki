@@ -1,6 +1,6 @@
 This guide is primarily written for Windows users. However, development is done on a (Gentoo) Linux laptop, so Linux users should have a smooth setup.
 
-## Installing the webUI/Backend
+## Installing the WebUI/Backend
 
 Follow the corresponding installation guide from AUTOMATIC1111's wiki:
 
@@ -72,6 +72,18 @@ The `SD Plugin` docked window should appear on the left of the Krita window. If 
 If the `SD Plugin` docked window doesn't appear and isn't present under `Settings > Dockers`, follow steps 1 to 4 from [Enabling the plugin](#enabling-the-plugin). `Stable Diffusion Plugin` will likely be greyed out. [Submit an issue](https://github.com/Interpause/auto-sd-krita/issues) with the error message that is shown when hovering over it.
 
 If `Stable Diffusion Plugin` is not present, ensure you followed [Install the plugin](#install-the-plugin) closely.
+
+## Updating
+
+### WebUI/Backend
+
+If installed using `git`, the code should automatically pull updates on start up. If it doesn't, open a Command Prompt inside the `auto-sd-krita` folder and do `git pull` or use [Github Desktop](https://desktop.github.com/) to do so.
+
+### Plugin
+
+If you used the **symlink install** then no action is required here besides restarting Krita.
+
+Otherwise, repeat [Install the plugin](#install-the-plugin) after pulling the updates.
 
 ## Next Steps
 
