@@ -2,6 +2,7 @@ If you can solve any of these, feel free to make a pull request.
 
 - Regularly update to upstream & fix resultant bugs.
   - I will do this at least once a week; more often if there are no breaking changes.
+- Cheat script that modifies AUTO's fork with my changes cause git lets you do that.
 - Figure out API for calling scripts.
   - Mainly to add back SD upscaling, it was refactored to a script upstream. See <https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/91bfc71261e160451e89f35a7c0eef66ff98877c>.
   - Add Outpainting MK2 script.
