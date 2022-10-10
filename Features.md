@@ -1,3 +1,5 @@
+See <https://github.com/AUTOMATIC1111/stable-diffusion-webui/wiki/Features> for upstream features!
+
 - Gradio WebUI is fully functional and runs alongside the Krita plugin!
   - Some things are better done in the WebUI than the Krita Plugin GUI (i.e. training textual inversion)
 - Images always pass through the upscaler when scaling up no matter which mode is being used unless set to "None".
