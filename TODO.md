@@ -8,6 +8,7 @@ If you can solve any of these, feel free to make a pull request.
   - Add Outpainting MK2 script.
 - Fix remote usage of the Krita plugin.
 - Save prompts used per Krita document.
+- Hypernetwork selection.
 - Fix new samplers that need configuration.
 - Expose more config options present in `krita_config.yaml` in the GUI.
   - Seed variation
