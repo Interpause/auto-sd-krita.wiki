@@ -14,6 +14,7 @@ If you can solve any of these, feel free to make a pull request.
   - Seed variation
   - scripts
 - Figure out how to do async with pyQt to prevent GUI freeze.
+- Make it more convenient to send images to/from webUI.
 - More user feedback.
   - Figure out APIs for live progress feedback.
   - API to feedback token limit.
