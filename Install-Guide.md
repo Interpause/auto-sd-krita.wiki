@@ -2,6 +2,8 @@ This guide is primarily written for Windows users. However, development is done 
 
 If you already have installed AUTOMATIC1111's fork, you might want to check out this instead: [Quick Switch Using Existing AUTOMATIC1111 Install](https://github.com/Interpause/auto-sd-krita/wiki/Quick-Switch-Using-Existing-AUTOMATIC1111-Install).
 
+**NOTE**: Even if you have used a _another/previous Krita plugin_, you must follow [Installing the WebUI/Backend](#installing-the-webuibackend) below. Our APIs are very unlikely to be compatible.
+
 ## Installing the WebUI/Backend
 
 Follow the corresponding installation guide from AUTOMATIC1111's wiki:
