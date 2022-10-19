@@ -10,3 +10,7 @@ To revert:
 ```sh
 git switch master
 ```
+
+## Next Steps
+
+Continue on from [Install Guide#Plugin Installation](https://github.com/Interpause/auto-sd-krita/wiki/Install-Guide#plugin-installation).
