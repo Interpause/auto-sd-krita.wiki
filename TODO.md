@@ -8,7 +8,7 @@ If you can solve any of these, feel free to make a pull request.
   - Add Outpainting MK2 script.
 - Fix remote usage of the Krita plugin.
 - Save prompts used per Krita document.
-- Hypernetwork selection.
+- Hypernetwork & VAE selection.
 - Fix new samplers that need configuration.
 - Expose more config options present in `krita_config.yaml` in the GUI.
   - Seed variation
@@ -21,3 +21,7 @@ If you can solve any of these, feel free to make a pull request.
 - Expose sampler parameters with explanation.
 - Improve & document the API.
 - _Proper_ Docker support and integration with Devcontainers.
+
+## Unrelated
+
+- Hmmm tag auto-complete... How would I do that in PyQt? https://github.com/DominikDoom/a1111-sd-webui-tagcomplete
