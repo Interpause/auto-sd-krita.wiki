@@ -32,7 +32,6 @@ If you can solve any of these, feel free to make a pull request.
 
 ## Bugs
 
-- Fix remote usage of the Krita plugin.
 - Figure out how to do async with pyQt to prevent GUI freeze.
 
 ## Unrelated
