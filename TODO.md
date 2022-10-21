@@ -12,7 +12,7 @@ If you can solve any of these, feel free to make a pull request.
 - Figure out API for calling scripts.
   - Mainly to add back SD upscaling, it was refactored to a script upstream. See <https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/91bfc71261e160451e89f35a7c0eef66ff98877c>.
   - Add Outpainting MK2 script.
-- Hypernetwork & VAE selection.
+- Hypernetwork selection.
 - Fix new samplers that need configuration.
 - Expose sampler parameters with explanation.
 - Expose more config options present in `krita_config.yaml` in the GUI.
