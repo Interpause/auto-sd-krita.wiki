@@ -21,6 +21,10 @@ If you can solve any of these, feel free to make a pull request.
 
 ## Features
 
+- Outpainting, of which possibilities are:
+  - Dedicated outpainting tab
+  - Using Sketch + Inpaint as Outpaint technique
+  - Figure out script API/copy the mechanism of outpainting MK2
 - Save prompts used per Krita document.
 - Make it more convenient to send images to/from webUI.
 - More user feedback.
