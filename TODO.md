@@ -36,8 +36,6 @@ If you can solve any of these, feel free to make a pull request.
 
 ## Bugs
 
-- Figure out how to do async with pyQt to prevent GUI freeze.
-
 ## Unrelated
 
 - Hmmm tag auto-complete... How would I do that in PyQt? https://github.com/DominikDoom/a1111-sd-webui-tagcomplete
