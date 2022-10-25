@@ -1,5 +1,32 @@
 If you can solve any of these, feel free to make a pull request.
 
+## Documentation
+
+### Feature Videos
+
+Short, under 5 mins videos demonstrating each feature.
+
+- Inpainting
+  - Selecting region vs using whole image
+  - Sketching + inpainting
+  - Rerolling features
+  - Removing boundaries (i.e. from img2img, outpainting or txt2img)
+  - Photoshopping in characters
+- Txt2Img
+  - base size/max size system for highres fix
+  - AUTO's highres fix
+  - Removing background from txt2img to use as stamps
+- Img2Img
+  - Sketching
+  - Creating variants of a good image
+- Outpainting
+  - Sketching + outpainting
+  - Txt2Img/Img2Img + outpainting
+  - Outpainting MK2
+- Upscaling
+  - SD upscale
+  - Conventional upscale
+
 ## Maintenance
 
 - Regularly update to upstream & fix resultant bugs.
