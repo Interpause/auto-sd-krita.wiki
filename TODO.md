@@ -19,6 +19,7 @@ Short, under 5 mins videos demonstrating each feature.
 - Img2Img
   - Sketching
   - Creating variants of a good image
+  - Selecting a polygon for img2img followed by inpainting to clean up
 - Outpainting
   - Sketching + outpainting
   - Txt2Img/Img2Img + outpainting
