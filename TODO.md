@@ -37,9 +37,6 @@ Short, under 5 mins videos demonstrating each feature.
 
 ## Upstream
 
-- Figure out API for calling scripts.
-  - Mainly to add back SD upscaling, it was refactored to a script upstream. See <https://github.com/AUTOMATIC1111/stable-diffusion-webui/commit/91bfc71261e160451e89f35a7c0eef66ff98877c>.
-  - Add Outpainting MK2 script.
 - Hypernetwork selection.
 - Fix new samplers that need configuration.
 - Expose sampler parameters with explanation.
@@ -52,9 +49,10 @@ Short, under 5 mins videos demonstrating each feature.
 - Outpainting, of which possibilities are:
   - Dedicated outpainting tab
   - Using Sketch + Inpaint as Outpaint technique
-  - Figure out script API/copy the mechanism of outpainting MK2
+  - Use outpainting Mk 2.
 - Save prompts used per Krita document.
 - Make it more convenient to send images to/from webUI.
+- Show request queue & allow request interruption.
 - More user feedback.
   - Figure out APIs for live progress feedback.
   - API to feedback token limit.
