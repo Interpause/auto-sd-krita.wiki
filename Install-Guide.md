@@ -89,6 +89,12 @@ If you used the **symlink install** then no action is required here besides rest
 
 Otherwise, repeat [Install the plugin](#install-the-plugin) after pulling the updates.
 
+## Troubleshooting
+
+- Are you running the modified backend? Do note the plugin isn't compatible with the backend of other plugins or the incomplete official API.
+- Delete `krita_diff_plugin.ini` and `krita_diff_plugin_scripts.ini` from `%APPDATA%\krita` (on Windows) or `~/.config/krita` (on Linux) if the plugin is unable to start.
+- If the plugin is able to start but doesn't function as expected, try `Restore Defaults` under the Config tab.
+
 ## Next Steps
 
 You might want to check out the [Usage Guide](https://github.com/Interpause/auto-sd-krita/wiki/Usage-Guide).
