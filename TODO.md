@@ -4,6 +4,8 @@ If you can solve any of these, feel free to make a pull request.
 
 ### Feature Videos
 
+**The Install Video Guide** (especially now that it should be even easier)
+
 Short, under 5 mins videos demonstrating each feature.
 
 - Inpainting
@@ -30,17 +32,15 @@ Short, under 5 mins videos demonstrating each feature.
 
 ## Maintenance
 
-- Regularly update to upstream & fix resultant bugs.
-  - I will do this at least once a week; more often if there are no breaking changes.
+- Fix bugs due to upstream internal API changes.
 - Improve & document the API.
-- _Proper_ Docker support and integration with Devcontainers.
 
 ## Upstream
 
 - Hypernetwork selection.
 - Fix new samplers that need configuration.
 - Expose sampler parameters with explanation.
-- Expose more config options present in `krita_config.yaml` in the GUI.
+- Expose more config options in the GUI.
   - Seed variation
   - scripts
 
