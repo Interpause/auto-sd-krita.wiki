@@ -1,3 +1,5 @@
+**UPDATE**: New Extension-based version: https://github.com/Interpause/auto-sd-paint-ext
+
 This guide is primarily written for Windows users. However, development is done on a (Gentoo) Linux laptop, so Linux users should have a smooth setup.
 
 If you already have installed AUTOMATIC1111's fork, you might want to check out this first: [Quick Switch Using Existing AUTOMATIC1111 Install](https://github.com/Interpause/auto-sd-krita/wiki/Quick-Switch-Using-Existing-AUTOMATIC1111-Install).
